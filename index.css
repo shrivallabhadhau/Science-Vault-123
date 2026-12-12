@@ -86,7 +86,7 @@ a{
     justify-content: center;
     align-items: stretch;
     background-color: #03000e;
-    color: #39035d;
+    color: white;
     border: 1px solid #39035d;
     border-radius: 10px;
     box-sizing: border-box;
@@ -104,7 +104,7 @@ a{
     padding: 15px 25px;
     box-sizing: border-box;
 
-    color: #39035d;
+    color: white;
     text-decoration: none;
     text-align: center;
     font-size: 24px;
@@ -115,7 +115,7 @@ a{
 
 #navbar .nav-item button{
     background-color: #03000e;
-    color: #3213bd;
+    color: white;
     border: none;
 }
 
@@ -123,7 +123,7 @@ a{
 
 #navbar .nav-item:hover {
     background-color: #03000e;
-    border-color: #3213bd;
+    border-color: white;
     transform: translateY(-5px);
     box-shadow: 0 10px 17px rgba(232, 225, 225, 0.3);
 }
