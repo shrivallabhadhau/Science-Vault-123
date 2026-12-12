@@ -123,7 +123,7 @@ a{
 
 #navbar .nav-item:hover {
     background-color: #03000e;
-    border-color: white;
+    border-color: #3213bd;
     transform: translateY(-5px);
     box-shadow: 0 10px 17px rgba(232, 225, 225, 0.3);
 }
